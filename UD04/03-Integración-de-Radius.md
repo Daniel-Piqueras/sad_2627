@@ -167,17 +167,3 @@ auth-nocache
 
 ---
 
-## Anexo: Índice de Capturas a Renombrar
-
-Para que todas las imágenes enlacen automáticamente en este documento, crea una carpeta llamada `capturas/` junto al archivo `.md` y renombra tus capturas con los siguientes nombres exactos:
-
-1. `01_freeradius_config_radtest.png` — Prueba local `radtest` / estado del servicio `freeradius`.
-2. `02_srv_vpn_inicio_plugin_crl.png` — Salida de `journalctl -u openvpn-server@server` mostrando `PLUGIN_INIT` y `CRL: loaded`.
-3. `03_cliente_ovpn_auth_user_pass.png` — Comprobación con `grep` de `auth-user-pass` y `auth-nocache` en `tecnico03.ovpn`.
-4. `04_prueba1_cliente_conexion_valida.png` — Terminal del cliente conectando con `tecnico01` (`Initialization Sequence Completed`).
-5. `05_prueba1_radius_accept_accounting.png` — Salida de `freeradius -X` mostrando `Access-Accept` y `Accounting-Request`.
-6. `06_prueba2_rechazo_password_erronea.png` — Salida de `AUTH_FAILED` en cliente / `Access-Reject` en RADIUS.
-7. `07_prueba3_discrepancia_identidad.png` — Conexión con `tecnico03.ovpn` usando credenciales de `tecnico02`.
-8. `08_prueba4_rechazo_crl_revocado.png` — Comprobación de `openssl crl` / rechazo por certificado revocado (`tecnico01.ovpn`).
-9. `09_prueba5_fail_closed_cliente.png` — Salida del cliente mostrando `AUTH_FAILED` con `srv-radius` apagado.
-10. `10_prueba5_fail_closed_srv_vpn.png` — Log de `SRV-VPN` mostrando `Got no response from radius server` y `status=1`.
